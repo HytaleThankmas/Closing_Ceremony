@@ -7,10 +7,10 @@ run/*
 run/universe/*
 !run/universe/worlds/
 run/universe/worlds/*
-!run/universe/worlds/KweeForSpeed/
+!run/universe/worlds/Fireworks/
 
-run/universe/worlds/KweeForSpeed/resources/Time.json
-run/universe/worlds/KweeForSpeed/resources/Time.json.bak
+run/universe/worlds/Fireworks/resources/Time.json
+run/universe/worlds/Fireworks/resources/Time.json.bak
 
 .idea/
 *.iml

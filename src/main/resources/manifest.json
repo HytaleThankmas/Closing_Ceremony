@@ -1,15 +1,15 @@
 {
-    "Group": "com.Kweeforspeed",
-    "Name": "kweeforspeed",
+    "Group": "com.Fireworks",
+    "Name": "Fireworks",
     "Version": "0.0.1",
-    "Description": "Race minigame for Hytale Thankmas 2026",
+    "Description": "Fireworks",
     "Authors": [
         {
             "Name": "NALO"
         }
     ],
-    "Website": "",
-    "ServerVersion": ">=0.6.8 <0.7.0",
+    "Website": "https://example.com",
+    "ServerVersion": ">=0.7.7 <0.8.0",
     "Dependencies": {
         "Hytale:AssetModule": "*",
         "Hytale:EntityModule": "*"
@@ -18,7 +18,7 @@
         
     },
     "DisabledByDefault": false,
-    "Main": "com.kweeforspeed.modid.Main",
+    "Main": "com.fireworks.modid.Main",
     "IncludesAssetPack": true,
     "UpdateChecker": {
         "CurseForge": ""

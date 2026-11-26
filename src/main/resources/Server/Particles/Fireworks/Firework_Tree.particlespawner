@@ -1,0 +1,80 @@
+{
+  "Particle": {
+    "Texture": "Particles/HT_Tall_Tree_Icon_v2.png",
+    "InitialAnimationFrame": {
+      "Color": "#ffffff",
+      "Scale": {
+        "X": {
+          "Min": 0.5,
+          "Max": 0.5
+        },
+        "Y": {
+          "Min": 0.5,
+          "Max": 0.5
+        }
+      }
+    },
+    "Animation": {
+      "0": {
+        "Opacity": 1,
+        "Color": "#ffffff",
+        "Scale": {
+          "X": {
+            "Min": 0.15,
+            "Max": 0.15
+          },
+          "Y": {
+            "Min": 0.15,
+            "Max": 0.15
+          }
+        }
+      },
+      "75": {
+        "Scale": {
+          "X": {
+            "Min": 0.35,
+            "Max": 0.35
+          },
+          "Y": {
+            "Max": 0.35,
+            "Min": 0.35
+          }
+        }
+      },
+      "100": {
+        "Scale": {
+          "X": {
+            "Min": 0,
+            "Max": 0
+          },
+          "Y": {
+            "Min": 0,
+            "Max": 0
+          }
+        }
+      }
+    }
+  },
+  "Shape": "Sphere",
+  "ParticleLifeSpan": {
+    "Min": 0.5,
+    "Max": 0.5
+  },
+  "ParticleRotationInfluence": "BillboardY",
+  "SpawnBurst": false,
+  "RenderMode": "Erosion",
+  "Attractors": [
+    {
+      "LinearAcceleration": {
+        "Y": 0.1
+      },
+      "LinearImpulse": {
+        "Y": 2.5
+      }
+    }
+  ],
+  "SpawnRate": {
+    "Min": 1,
+    "Max": 1
+  }
+}

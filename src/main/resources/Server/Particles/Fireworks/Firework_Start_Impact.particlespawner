@@ -1,0 +1,91 @@
+{
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/Flash_Spritesheet3.png",
+    "InitialAnimationFrame": {
+      "Color": "#ffffff",
+      "Scale": {
+        "X": {
+          "Min": 1,
+          "Max": 1
+        },
+        "Y": {
+          "Min": 1,
+          "Max": 1
+        }
+      },
+      "Rotation": {
+        "X": {
+          "Min": -35,
+          "Max": 360
+        },
+        "Y": {
+          "Min": -35,
+          "Max": 360
+        },
+        "Z": {
+          "Min": -35,
+          "Max": -35
+        }
+      }
+    },
+    "Animation": {
+      "0": {
+        "Scale": {
+          "X": {
+            "Min": 0,
+            "Max": 0
+          },
+          "Y": {
+            "Min": 0,
+            "Max": 0
+          }
+        },
+        "FrameIndex": {
+          "Min": 0,
+          "Max": 3
+        }
+      },
+      "100": {
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "FrameIndex": {
+          "Min": 0,
+          "Max": 3
+        }
+      }
+    },
+    "FrameSize": {
+      "Width": 64,
+      "Height": 64
+    }
+  },
+  "Shape": "Sphere",
+  "ParticleLifeSpan": {
+    "Min": 1,
+    "Max": 1
+  },
+  "ParticleRotationInfluence": "BillboardY",
+  "RenderMode": "Erosion",
+  "SpawnRate": {
+    "Min": 5,
+    "Max": 5
+  },
+  "EmitOffset": {
+    "X": {
+      "Min": 0.5,
+      "Max": 0.5
+    },
+    "Z": {
+      "Max": 0.5,
+      "Min": 0.5
+    }
+  }
+}

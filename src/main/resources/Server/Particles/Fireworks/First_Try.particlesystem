@@ -1,0 +1,12 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Firework_Tree"
+    },
+    {
+      "SpawnerId": "Firework_Tree2"
+    }
+  ],
+  "IsImportant": true,
+  "CullDistance": 1000
+}
