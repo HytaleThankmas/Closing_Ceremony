@@ -1,0 +1,79 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "HTM_Firework_Rocket_Trail",
+      "SpawnRate": {
+        "Min": 1,
+        "Max": 1
+      },
+      "MaxConcurrent": 1,
+      "TotalSpawners": 1,
+      "LifeSpan": {
+        "Min": 2.55,
+        "Max": 2.55
+      },
+      "InitialVelocity": {
+        "Speed": {
+          "Min": 25.3,
+          "Max": 25.3
+        },
+        "Pitch": {
+          "Min": 90,
+          "Max": 90
+        },
+        "Yaw": {
+          "Min": 0,
+          "Max": 0
+        }
+      },
+      "Attractors": [
+        {
+          "LinearAcceleration": {
+            "X": 0,
+            "Y": -10,
+            "Z": 0
+          }
+        }
+      ]
+    },
+    {
+      "SpawnerId": "HTM_Firework_2026_Image",
+      "StartDelay": 2.55,
+      "PositionOffset": {
+        "X": 0,
+        "Y": 32,
+        "Z": 0
+      }
+    },
+    {
+      "SpawnerId": "HTM_Firework_2026_Frame_Gold",
+      "StartDelay": 2.55,
+      "PositionOffset": {
+        "X": 0,
+        "Y": 32,
+        "Z": 0
+      },
+      "LifeSpan": {
+        "Min": 4.3,
+        "Max": 4.3
+      }
+    },
+    {
+      "SpawnerId": "HTM_Firework_2026_Frame_White",
+      "StartDelay": 2.55,
+      "PositionOffset": {
+        "X": 0,
+        "Y": 32,
+        "Z": 0
+      },
+      "LifeSpan": {
+        "Min": 4.3,
+        "Max": 4.3
+      }
+    }
+  ],
+  "LifeSpan": 8.15,
+  "IsImportant": true,
+  "CullDistance": 1000,
+  "BoundingRadius": 150
+}

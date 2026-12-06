@@ -1,0 +1,123 @@
+{
+  "RenderMode": "BlendAdd",
+  "Shape": "Sphere",
+  "EmitOffset": {
+    "X": {
+      "Min": 0,
+      "Max": 1
+    },
+    "Y": {
+      "Min": 0,
+      "Max": 1
+    },
+    "Z": {
+      "Min": 0,
+      "Max": 1
+    }
+  },
+  "UseEmitDirection": true,
+  "ParticleRotationInfluence": "Billboard",
+  "LightInfluence": 0,
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "MaxConcurrentParticles": 14,
+  "ParticleLifeSpan": {
+    "Min": 0.15,
+    "Max": 0.6
+  },
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 0.5,
+      "Max": 2.5
+    }
+  },
+  "Attractors": [
+    {
+      "LinearAcceleration": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "DampingMultiplier": {
+        "X": 0.9,
+        "Y": 0.9,
+        "Z": 0.9
+      }
+    }
+  ],
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/Spark2.png",
+    "ScaleRatioConstraint": "None",
+    "Animation": {
+      "0": {
+        "Opacity": 1,
+        "Scale": {
+          "X": {
+            "Min": 3.2,
+            "Max": 3.2
+          },
+          "Y": {
+            "Min": 3.2,
+            "Max": 3.2
+          }
+        },
+        "Color": "#fffbb0"
+      },
+      "15": {
+        "Scale": {
+          "X": {
+            "Min": 3.2,
+            "Max": 3.2
+          },
+          "Y": {
+            "Min": 3.2,
+            "Max": 3.2
+          }
+        },
+        "Color": "#ffee40"
+      },
+      "75": {
+        "Opacity": 0.6,
+        "Color": "#ffe020"
+      },
+      "100": {
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 3.2,
+            "Max": 3.2
+          },
+          "Y": {
+            "Min": 3.2,
+            "Max": 3.2
+          }
+        },
+        "Color": "#e0b000"
+      }
+    },
+    "InitialAnimationFrame": {
+      "Opacity": 1,
+      "Scale": {
+        "X": {
+          "Min": 0.7,
+          "Max": 0.7
+        },
+        "Y": {
+          "Min": 0.7,
+          "Max": 0.7
+        }
+      }
+    },
+    "SoftParticles": "Disable"
+  },
+  "SpawnBurst": true,
+  "SpawnRate": {
+    "Min": 14,
+    "Max": 14
+  },
+  "TotalParticles": {
+    "Min": 14,
+    "Max": 14
+  }
+}

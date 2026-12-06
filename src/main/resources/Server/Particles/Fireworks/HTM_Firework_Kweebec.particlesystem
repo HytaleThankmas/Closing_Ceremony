@@ -1,0 +1,79 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "HTM_Firework_Rocket_Trail",
+      "SpawnRate": {
+        "Min": 1,
+        "Max": 1
+      },
+      "MaxConcurrent": 1,
+      "TotalSpawners": 1,
+      "LifeSpan": {
+        "Min": 2.35,
+        "Max": 2.35
+      },
+      "InitialVelocity": {
+        "Speed": {
+          "Min": 23.65,
+          "Max": 23.65
+        },
+        "Pitch": {
+          "Min": 90,
+          "Max": 90
+        },
+        "Yaw": {
+          "Min": 0,
+          "Max": 0
+        }
+      },
+      "Attractors": [
+        {
+          "LinearAcceleration": {
+            "X": 0,
+            "Y": -10,
+            "Z": 0
+          }
+        }
+      ]
+    },
+    {
+      "SpawnerId": "HTM_Firework_Kweebec_Image",
+      "StartDelay": 2.35,
+      "PositionOffset": {
+        "X": 0,
+        "Y": 28,
+        "Z": 0
+      }
+    },
+    {
+      "SpawnerId": "HTM_Firework_Kweebec_Frame_Gold",
+      "StartDelay": 2.35,
+      "PositionOffset": {
+        "X": 0,
+        "Y": 28,
+        "Z": 0
+      },
+      "LifeSpan": {
+        "Min": 4.3,
+        "Max": 4.3
+      }
+    },
+    {
+      "SpawnerId": "HTM_Firework_Kweebec_Frame_White",
+      "StartDelay": 2.35,
+      "PositionOffset": {
+        "X": 0,
+        "Y": 28,
+        "Z": 0
+      },
+      "LifeSpan": {
+        "Min": 4.3,
+        "Max": 4.3
+      }
+    }
+  ],
+  "LifeSpan": 7.95,
+  "IsImportant": true,
+  "CullDistance": 1000,
+  "BoundingRadius": 150
+}

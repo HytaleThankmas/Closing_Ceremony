@@ -1,0 +1,62 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "HTM_Firework_Rocket_Trail",
+      "SpawnRate": {
+        "Min": 1,
+        "Max": 1
+      },
+      "MaxConcurrent": 1,
+      "TotalSpawners": 1,
+      "LifeSpan": {
+        "Min": 2.45,
+        "Max": 2.45
+      },
+      "InitialVelocity": {
+        "Speed": {
+          "Min": 24.5,
+          "Max": 24.5
+        },
+        "Pitch": {
+          "Min": 90,
+          "Max": 90
+        },
+        "Yaw": {
+          "Min": 0,
+          "Max": 0
+        }
+      },
+      "Attractors": [
+        {
+          "LinearAcceleration": {
+            "X": 0,
+            "Y": -10,
+            "Z": 0
+          }
+        }
+      ]
+    },
+    {
+      "SpawnerId": "HTM_Firework_Flash",
+      "StartDelay": 2.45,
+      "PositionOffset": {
+        "X": 0,
+        "Y": 30,
+        "Z": 0
+      }
+    },
+    {
+      "SpawnerId": "HTM_Firework_Burst",
+      "StartDelay": 2.45,
+      "PositionOffset": {
+        "X": 0,
+        "Y": 30,
+        "Z": 0
+      }
+    }
+  ],
+  "LifeSpan": 6.05,
+  "IsImportant": true,
+  "CullDistance": 1000,
+  "BoundingRadius": 150
+}

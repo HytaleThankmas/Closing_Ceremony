@@ -1,0 +1,420 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "HTM_Firework_Rocket_Trail",
+      "SpawnRate": {
+        "Min": 1,
+        "Max": 1
+      },
+      "MaxConcurrent": 1,
+      "TotalSpawners": 1,
+      "LifeSpan": {
+        "Min": 2.5,
+        "Max": 2.5
+      },
+      "InitialVelocity": {
+        "Speed": {
+          "Min": 24.9,
+          "Max": 24.9
+        },
+        "Pitch": {
+          "Min": 90,
+          "Max": 90
+        },
+        "Yaw": {
+          "Min": 0,
+          "Max": 0
+        }
+      },
+      "Attractors": [
+        {
+          "LinearAcceleration": {
+            "X": 0,
+            "Y": -10,
+            "Z": 0
+          }
+        }
+      ]
+    },
+    {
+      "SpawnerId": "HTM_Firework_Flash",
+      "StartDelay": 2.5,
+      "PositionOffset": {
+        "X": 0,
+        "Y": 31,
+        "Z": 0
+      }
+    },
+    {
+      "SpawnerId": "HTM_Firework_Crackle_Burst",
+      "StartDelay": 2.5,
+      "PositionOffset": {
+        "X": 0,
+        "Y": 31,
+        "Z": 0
+      }
+    },
+    {
+      "SpawnerId": "HTM_Firework_Crackle_Star_High",
+      "StartDelay": 2.5,
+      "PositionOffset": {
+        "X": 0,
+        "Y": 31,
+        "Z": 0
+      }
+    },
+    {
+      "SpawnerId": "HTM_Firework_Crackle_Star_High",
+      "StartDelay": 2.5,
+      "PositionOffset": {
+        "X": 0,
+        "Y": 31,
+        "Z": 0
+      },
+      "RotationOffset": {
+        "Yaw": 90,
+        "Pitch": 0,
+        "Roll": 0
+      }
+    },
+    {
+      "SpawnerId": "HTM_Firework_Crackle_Star_High",
+      "StartDelay": 2.5,
+      "PositionOffset": {
+        "X": 0,
+        "Y": 31,
+        "Z": 0
+      },
+      "RotationOffset": {
+        "Yaw": 180,
+        "Pitch": 0,
+        "Roll": 0
+      }
+    },
+    {
+      "SpawnerId": "HTM_Firework_Crackle_Star_High",
+      "StartDelay": 2.5,
+      "PositionOffset": {
+        "X": 0,
+        "Y": 31,
+        "Z": 0
+      },
+      "RotationOffset": {
+        "Yaw": 270,
+        "Pitch": 0,
+        "Roll": 0
+      }
+    },
+    {
+      "SpawnerId": "HTM_Firework_Crackle_Star_Side",
+      "StartDelay": 2.5,
+      "PositionOffset": {
+        "X": 0,
+        "Y": 31,
+        "Z": 0
+      }
+    },
+    {
+      "SpawnerId": "HTM_Firework_Crackle_Star_Side",
+      "StartDelay": 2.5,
+      "PositionOffset": {
+        "X": 0,
+        "Y": 31,
+        "Z": 0
+      },
+      "RotationOffset": {
+        "Yaw": 90,
+        "Pitch": 0,
+        "Roll": 0
+      }
+    },
+    {
+      "SpawnerId": "HTM_Firework_Crackle_Star_Side",
+      "StartDelay": 2.5,
+      "PositionOffset": {
+        "X": 0,
+        "Y": 31,
+        "Z": 0
+      },
+      "RotationOffset": {
+        "Yaw": 180,
+        "Pitch": 0,
+        "Roll": 0
+      }
+    },
+    {
+      "SpawnerId": "HTM_Firework_Crackle_Star_Side",
+      "StartDelay": 2.5,
+      "PositionOffset": {
+        "X": 0,
+        "Y": 31,
+        "Z": 0
+      },
+      "RotationOffset": {
+        "Yaw": 270,
+        "Pitch": 0,
+        "Roll": 0
+      }
+    },
+    {
+      "SpawnerId": "HTM_Firework_Crackle_Star_Mid",
+      "StartDelay": 2.5,
+      "PositionOffset": {
+        "X": 0,
+        "Y": 31,
+        "Z": 0
+      },
+      "RotationOffset": {
+        "Yaw": 45,
+        "Pitch": 0,
+        "Roll": 0
+      }
+    },
+    {
+      "SpawnerId": "HTM_Firework_Crackle_Star_Mid",
+      "StartDelay": 2.5,
+      "PositionOffset": {
+        "X": 0,
+        "Y": 31,
+        "Z": 0
+      },
+      "RotationOffset": {
+        "Yaw": 135,
+        "Pitch": 0,
+        "Roll": 0
+      }
+    },
+    {
+      "SpawnerId": "HTM_Firework_Crackle_Star_Mid",
+      "StartDelay": 2.5,
+      "PositionOffset": {
+        "X": 0,
+        "Y": 31,
+        "Z": 0
+      },
+      "RotationOffset": {
+        "Yaw": 225,
+        "Pitch": 0,
+        "Roll": 0
+      }
+    },
+    {
+      "SpawnerId": "HTM_Firework_Crackle_Star_Mid",
+      "StartDelay": 2.5,
+      "PositionOffset": {
+        "X": 0,
+        "Y": 31,
+        "Z": 0
+      },
+      "RotationOffset": {
+        "Yaw": 315,
+        "Pitch": 0,
+        "Roll": 0
+      }
+    },
+    {
+      "SpawnerId": "HTM_Firework_Crackle_Star_Low",
+      "StartDelay": 2.5,
+      "PositionOffset": {
+        "X": 0,
+        "Y": 31,
+        "Z": 0
+      },
+      "RotationOffset": {
+        "Yaw": 45,
+        "Pitch": 0,
+        "Roll": 0
+      }
+    },
+    {
+      "SpawnerId": "HTM_Firework_Crackle_Star_Low",
+      "StartDelay": 2.5,
+      "PositionOffset": {
+        "X": 0,
+        "Y": 31,
+        "Z": 0
+      },
+      "RotationOffset": {
+        "Yaw": 135,
+        "Pitch": 0,
+        "Roll": 0
+      }
+    },
+    {
+      "SpawnerId": "HTM_Firework_Crackle_Star_Low",
+      "StartDelay": 2.5,
+      "PositionOffset": {
+        "X": 0,
+        "Y": 31,
+        "Z": 0
+      },
+      "RotationOffset": {
+        "Yaw": 225,
+        "Pitch": 0,
+        "Roll": 0
+      }
+    },
+    {
+      "SpawnerId": "HTM_Firework_Crackle_Star_Low",
+      "StartDelay": 2.5,
+      "PositionOffset": {
+        "X": 0,
+        "Y": 31,
+        "Z": 0
+      },
+      "RotationOffset": {
+        "Yaw": 315,
+        "Pitch": 0,
+        "Roll": 0
+      }
+    },
+    {
+      "SpawnerId": "HTM_Firework_Crackle_Pop",
+      "StartDelay": 4,
+      "PositionOffset": {
+        "X": 11.95,
+        "Y": 20.35,
+        "Z": 11.95
+      }
+    },
+    {
+      "SpawnerId": "HTM_Firework_Crackle_Pop",
+      "StartDelay": 4,
+      "PositionOffset": {
+        "X": 11.95,
+        "Y": 20.35,
+        "Z": -11.95
+      }
+    },
+    {
+      "SpawnerId": "HTM_Firework_Crackle_Pop",
+      "StartDelay": 4,
+      "PositionOffset": {
+        "X": -11.95,
+        "Y": 20.35,
+        "Z": 11.95
+      }
+    },
+    {
+      "SpawnerId": "HTM_Firework_Crackle_Pop",
+      "StartDelay": 4,
+      "PositionOffset": {
+        "X": -11.95,
+        "Y": 20.35,
+        "Z": -11.95
+      }
+    },
+    {
+      "SpawnerId": "HTM_Firework_Crackle_Pop",
+      "StartDelay": 4.1,
+      "PositionOffset": {
+        "X": 13.6,
+        "Y": 39.45,
+        "Z": 0
+      }
+    },
+    {
+      "SpawnerId": "HTM_Firework_Crackle_Pop",
+      "StartDelay": 4.1,
+      "PositionOffset": {
+        "X": -13.6,
+        "Y": 39.45,
+        "Z": 0
+      }
+    },
+    {
+      "SpawnerId": "HTM_Firework_Crackle_Pop",
+      "StartDelay": 4.1,
+      "PositionOffset": {
+        "X": 0,
+        "Y": 39.45,
+        "Z": 13.6
+      }
+    },
+    {
+      "SpawnerId": "HTM_Firework_Crackle_Pop",
+      "StartDelay": 4.1,
+      "PositionOffset": {
+        "X": 0,
+        "Y": 39.45,
+        "Z": -13.6
+      }
+    },
+    {
+      "SpawnerId": "HTM_Firework_Crackle_Pop",
+      "StartDelay": 4.3,
+      "PositionOffset": {
+        "X": 13.25,
+        "Y": 35.3,
+        "Z": 13.25
+      }
+    },
+    {
+      "SpawnerId": "HTM_Firework_Crackle_Pop",
+      "StartDelay": 4.3,
+      "PositionOffset": {
+        "X": 13.25,
+        "Y": 35.3,
+        "Z": -13.25
+      }
+    },
+    {
+      "SpawnerId": "HTM_Firework_Crackle_Pop",
+      "StartDelay": 4.3,
+      "PositionOffset": {
+        "X": -13.25,
+        "Y": 35.3,
+        "Z": 13.25
+      }
+    },
+    {
+      "SpawnerId": "HTM_Firework_Crackle_Pop",
+      "StartDelay": 4.3,
+      "PositionOffset": {
+        "X": -13.25,
+        "Y": 35.3,
+        "Z": -13.25
+      }
+    },
+    {
+      "SpawnerId": "HTM_Firework_Crackle_Pop",
+      "StartDelay": 4.4,
+      "PositionOffset": {
+        "X": 22.7,
+        "Y": 25.75,
+        "Z": 0
+      }
+    },
+    {
+      "SpawnerId": "HTM_Firework_Crackle_Pop",
+      "StartDelay": 4.4,
+      "PositionOffset": {
+        "X": -22.7,
+        "Y": 25.75,
+        "Z": 0
+      }
+    },
+    {
+      "SpawnerId": "HTM_Firework_Crackle_Pop",
+      "StartDelay": 4.4,
+      "PositionOffset": {
+        "X": 0,
+        "Y": 25.75,
+        "Z": 22.7
+      }
+    },
+    {
+      "SpawnerId": "HTM_Firework_Crackle_Pop",
+      "StartDelay": 4.4,
+      "PositionOffset": {
+        "X": 0,
+        "Y": 25.75,
+        "Z": -22.7
+      }
+    }
+  ],
+  "LifeSpan": 7.1,
+  "IsImportant": true,
+  "CullDistance": 1000,
+  "BoundingRadius": 150
+}

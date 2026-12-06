@@ -1,9 +1,0 @@
-{
-  "Spawners": [
-    {
-      "SpawnerId": "Firework_Start_Impact"
-    }
-  ],
-  "IsImportant": true,
-  "CullDistance": 1000
-}

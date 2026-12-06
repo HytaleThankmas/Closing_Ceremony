@@ -1,0 +1,265 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "HTM_Firework_Rocket_Trail",
+      "SpawnRate": {
+        "Min": 1,
+        "Max": 1
+      },
+      "MaxConcurrent": 1,
+      "TotalSpawners": 1,
+      "LifeSpan": {
+        "Min": 2.4,
+        "Max": 2.4
+      },
+      "InitialVelocity": {
+        "Speed": {
+          "Min": 24.1,
+          "Max": 24.1
+        },
+        "Pitch": {
+          "Min": 90,
+          "Max": 90
+        },
+        "Yaw": {
+          "Min": 0,
+          "Max": 0
+        }
+      },
+      "Attractors": [
+        {
+          "LinearAcceleration": {
+            "X": 0,
+            "Y": -10,
+            "Z": 0
+          }
+        }
+      ]
+    },
+    {
+      "SpawnerId": "HTM_Firework_Flash",
+      "StartDelay": 2.4,
+      "PositionOffset": {
+        "X": 0,
+        "Y": 29,
+        "Z": 0
+      }
+    },
+    {
+      "SpawnerId": "HTM_Firework_Fish_Burst",
+      "StartDelay": 2.4,
+      "PositionOffset": {
+        "X": 0,
+        "Y": 29,
+        "Z": 0
+      },
+      "SpawnRate": {
+        "Min": 9,
+        "Max": 9
+      },
+      "MaxConcurrent": 9,
+      "TotalSpawners": 9,
+      "LifeSpan": {
+        "Min": 1.75,
+        "Max": 1.75
+      },
+      "InitialVelocity": {
+        "Speed": {
+          "Min": 7,
+          "Max": 10
+        },
+        "Pitch": {
+          "Min": -90,
+          "Max": 90
+        },
+        "Yaw": {
+          "Min": -180,
+          "Max": 180
+        }
+      },
+      "Attractors": [
+        {
+          "DampingMultiplier": {
+            "X": 0.95,
+            "Y": 0.95,
+            "Z": 0.95
+          },
+          "RadialAxis": {
+            "X": 0,
+            "Y": 1,
+            "Z": 0
+          },
+          "RadialTangentAcceleration": 20,
+          "LinearAcceleration": {
+            "X": 0,
+            "Y": -1,
+            "Z": 0
+          }
+        }
+      ]
+    },
+    {
+      "SpawnerId": "HTM_Firework_Fish_Burst",
+      "StartDelay": 2.4,
+      "PositionOffset": {
+        "X": 0,
+        "Y": 29,
+        "Z": 0
+      },
+      "SpawnRate": {
+        "Min": 9,
+        "Max": 9
+      },
+      "MaxConcurrent": 9,
+      "TotalSpawners": 9,
+      "LifeSpan": {
+        "Min": 1.75,
+        "Max": 1.75
+      },
+      "InitialVelocity": {
+        "Speed": {
+          "Min": 7,
+          "Max": 10
+        },
+        "Pitch": {
+          "Min": -90,
+          "Max": 90
+        },
+        "Yaw": {
+          "Min": -180,
+          "Max": 180
+        }
+      },
+      "Attractors": [
+        {
+          "DampingMultiplier": {
+            "X": 0.95,
+            "Y": 0.95,
+            "Z": 0.95
+          },
+          "RadialAxis": {
+            "X": 0,
+            "Y": 1,
+            "Z": 0
+          },
+          "RadialTangentAcceleration": -20,
+          "LinearAcceleration": {
+            "X": 0,
+            "Y": -1,
+            "Z": 0
+          }
+        }
+      ]
+    },
+    {
+      "SpawnerId": "HTM_Firework_Fish_Burst",
+      "StartDelay": 2.4,
+      "PositionOffset": {
+        "X": 0,
+        "Y": 29,
+        "Z": 0
+      },
+      "SpawnRate": {
+        "Min": 9,
+        "Max": 9
+      },
+      "MaxConcurrent": 9,
+      "TotalSpawners": 9,
+      "LifeSpan": {
+        "Min": 1.75,
+        "Max": 1.75
+      },
+      "InitialVelocity": {
+        "Speed": {
+          "Min": 7,
+          "Max": 10
+        },
+        "Pitch": {
+          "Min": -90,
+          "Max": 90
+        },
+        "Yaw": {
+          "Min": -180,
+          "Max": 180
+        }
+      },
+      "Attractors": [
+        {
+          "DampingMultiplier": {
+            "X": 0.95,
+            "Y": 0.95,
+            "Z": 0.95
+          },
+          "RadialAxis": {
+            "X": 1,
+            "Y": 0,
+            "Z": 1
+          },
+          "RadialTangentAcceleration": 20,
+          "LinearAcceleration": {
+            "X": 0,
+            "Y": -1,
+            "Z": 0
+          }
+        }
+      ]
+    },
+    {
+      "SpawnerId": "HTM_Firework_Fish_Burst",
+      "StartDelay": 2.4,
+      "PositionOffset": {
+        "X": 0,
+        "Y": 29,
+        "Z": 0
+      },
+      "SpawnRate": {
+        "Min": 9,
+        "Max": 9
+      },
+      "MaxConcurrent": 9,
+      "TotalSpawners": 9,
+      "LifeSpan": {
+        "Min": 1.75,
+        "Max": 1.75
+      },
+      "InitialVelocity": {
+        "Speed": {
+          "Min": 7,
+          "Max": 10
+        },
+        "Pitch": {
+          "Min": -90,
+          "Max": 90
+        },
+        "Yaw": {
+          "Min": -180,
+          "Max": 180
+        }
+      },
+      "Attractors": [
+        {
+          "DampingMultiplier": {
+            "X": 0.95,
+            "Y": 0.95,
+            "Z": 0.95
+          },
+          "RadialAxis": {
+            "X": 1,
+            "Y": 0,
+            "Z": 1
+          },
+          "RadialTangentAcceleration": -20,
+          "LinearAcceleration": {
+            "X": 0,
+            "Y": -1,
+            "Z": 0
+          }
+        }
+      ]
+    }
+  ],
+  "LifeSpan": 6,
+  "IsImportant": true,
+  "CullDistance": 1000,
+  "BoundingRadius": 150
+}

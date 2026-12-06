@@ -1,0 +1,85 @@
+{
+  "RenderMode": "BlendAdd",
+  "ParticleRotationInfluence": "BillboardY",
+  "LinearFiltering": true,
+  "LightInfluence": 0,
+  "ParticleRotateWithSpawner": true,
+  "MaxConcurrentParticles": 2,
+  "ParticleLifeSpan": {
+    "Min": 5.2,
+    "Max": 5.2
+  },
+  "Particle": {
+    "Texture": "Particles/HTM_Logo_Tree.png",
+    "ScaleRatioConstraint": "None",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 0,
+            "Max": 0
+          },
+          "Y": {
+            "Min": 0,
+            "Max": 0
+          }
+        }
+      },
+      "4": {
+        "Opacity": 1,
+        "Scale": {
+          "X": {
+            "Min": 3,
+            "Max": 3
+          },
+          "Y": {
+            "Min": 3,
+            "Max": 3
+          }
+        }
+      },
+      "7": {
+        "Scale": {
+          "X": {
+            "Min": 2.65,
+            "Max": 2.65
+          },
+          "Y": {
+            "Min": 2.65,
+            "Max": 2.65
+          }
+        }
+      },
+      "62": {
+        "Opacity": 1
+      },
+      "100": {
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 2.65,
+            "Max": 2.65
+          },
+          "Y": {
+            "Min": 2.65,
+            "Max": 2.65
+          }
+        }
+      }
+    },
+    "InitialAnimationFrame": {
+      "Opacity": 1
+    },
+    "SoftParticles": "Disable"
+  },
+  "SpawnBurst": true,
+  "SpawnRate": {
+    "Min": 2,
+    "Max": 2
+  },
+  "TotalParticles": {
+    "Min": 2,
+    "Max": 2
+  }
+}
