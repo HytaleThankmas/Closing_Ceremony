@@ -9,13 +9,13 @@
       "MaxConcurrent": 1,
       "TotalSpawners": 1,
       "LifeSpan": {
-        "Min": 2.45,
-        "Max": 2.45
+        "Min": 2.5,
+        "Max": 2.5
       },
       "InitialVelocity": {
         "Speed": {
-          "Min": 24.5,
-          "Max": 24.5
+          "Min": 26.5,
+          "Max": 26.5
         },
         "Pitch": {
           "Min": 90,
@@ -38,24 +38,24 @@
     },
     {
       "SpawnerId": "HTM_Firework_Flash",
-      "StartDelay": 2.45,
+      "StartDelay": 2.5,
       "PositionOffset": {
         "X": 0,
-        "Y": 30,
+        "Y": 35,
         "Z": 0
       }
     },
     {
       "SpawnerId": "HTM_Firework_Burst",
-      "StartDelay": 2.45,
+      "StartDelay": 2.5,
       "PositionOffset": {
         "X": 0,
-        "Y": 30,
+        "Y": 35,
         "Z": 0
       }
     }
   ],
-  "LifeSpan": 6.05,
+  "LifeSpan": 6.1,
   "IsImportant": true,
   "CullDistance": 1000,
   "BoundingRadius": 150

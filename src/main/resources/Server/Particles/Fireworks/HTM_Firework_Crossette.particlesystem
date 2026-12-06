@@ -9,13 +9,13 @@
       "MaxConcurrent": 1,
       "TotalSpawners": 1,
       "LifeSpan": {
-        "Min": 2.3,
-        "Max": 2.3
+        "Min": 2.5,
+        "Max": 2.5
       },
       "InitialVelocity": {
         "Speed": {
-          "Min": 23.25,
-          "Max": 23.25
+          "Min": 26.5,
+          "Max": 26.5
         },
         "Pitch": {
           "Min": 90,
@@ -38,28 +38,28 @@
     },
     {
       "SpawnerId": "HTM_Firework_Flash",
-      "StartDelay": 2.3,
+      "StartDelay": 2.5,
       "PositionOffset": {
         "X": 0,
-        "Y": 27,
+        "Y": 35,
         "Z": 0
       }
     },
     {
       "SpawnerId": "HTM_Firework_Crossette_Comet",
-      "StartDelay": 2.3,
+      "StartDelay": 2.5,
       "PositionOffset": {
         "X": 0,
-        "Y": 27,
+        "Y": 35,
         "Z": 0
       }
     },
     {
       "SpawnerId": "HTM_Firework_Crossette_Comet",
-      "StartDelay": 2.3,
+      "StartDelay": 2.5,
       "PositionOffset": {
         "X": 0,
-        "Y": 27,
+        "Y": 35,
         "Z": 0
       },
       "RotationOffset": {
@@ -70,10 +70,10 @@
     },
     {
       "SpawnerId": "HTM_Firework_Crossette_Comet",
-      "StartDelay": 2.3,
+      "StartDelay": 2.5,
       "PositionOffset": {
         "X": 0,
-        "Y": 27,
+        "Y": 35,
         "Z": 0
       },
       "RotationOffset": {
@@ -84,10 +84,10 @@
     },
     {
       "SpawnerId": "HTM_Firework_Crossette_Comet",
-      "StartDelay": 2.3,
+      "StartDelay": 2.5,
       "PositionOffset": {
         "X": 0,
-        "Y": 27,
+        "Y": 35,
         "Z": 0
       },
       "RotationOffset": {
@@ -98,60 +98,60 @@
     },
     {
       "SpawnerId": "HTM_Firework_Crossette_Comet_Up",
-      "StartDelay": 2.3,
+      "StartDelay": 2.5,
       "PositionOffset": {
         "X": 0,
-        "Y": 27,
+        "Y": 35,
         "Z": 0
       }
     },
     {
       "SpawnerId": "HTM_Firework_Crossette_Split",
-      "StartDelay": 3.2,
+      "StartDelay": 3.4,
       "PositionOffset": {
         "X": 13.2,
-        "Y": 32.5,
+        "Y": 40.5,
         "Z": 0
       }
     },
     {
       "SpawnerId": "HTM_Firework_Crossette_Split",
-      "StartDelay": 3.2,
+      "StartDelay": 3.4,
       "PositionOffset": {
         "X": -13.2,
-        "Y": 32.5,
+        "Y": 40.5,
         "Z": 0
       }
     },
     {
       "SpawnerId": "HTM_Firework_Crossette_Split",
-      "StartDelay": 3.2,
+      "StartDelay": 3.4,
       "PositionOffset": {
         "X": 0,
-        "Y": 32.5,
+        "Y": 40.5,
         "Z": 13.2
       }
     },
     {
       "SpawnerId": "HTM_Firework_Crossette_Split",
-      "StartDelay": 3.2,
+      "StartDelay": 3.4,
       "PositionOffset": {
         "X": 0,
-        "Y": 32.5,
+        "Y": 40.5,
         "Z": -13.2
       }
     },
     {
       "SpawnerId": "HTM_Firework_Crossette_Split",
-      "StartDelay": 3.2,
+      "StartDelay": 3.4,
       "PositionOffset": {
         "X": 0,
-        "Y": 40,
+        "Y": 48,
         "Z": 0
       }
     }
   ],
-  "LifeSpan": 7.5,
+  "LifeSpan": 7.7,
   "IsImportant": true,
   "CullDistance": 1000,
   "BoundingRadius": 150

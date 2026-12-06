@@ -9,13 +9,13 @@
       "MaxConcurrent": 1,
       "TotalSpawners": 1,
       "LifeSpan": {
-        "Min": 2.55,
-        "Max": 2.55
+        "Min": 2.5,
+        "Max": 2.5
       },
       "InitialVelocity": {
         "Speed": {
-          "Min": 25.3,
-          "Max": 25.3
+          "Min": 26.5,
+          "Max": 26.5
         },
         "Pitch": {
           "Min": 90,
@@ -38,19 +38,19 @@
     },
     {
       "SpawnerId": "HTM_Firework_Logo_Image",
-      "StartDelay": 2.55,
+      "StartDelay": 2.5,
       "PositionOffset": {
         "X": 0,
-        "Y": 32,
+        "Y": 35,
         "Z": 0
       }
     },
     {
       "SpawnerId": "HTM_Firework_Logo_Frame_Gold",
-      "StartDelay": 2.55,
+      "StartDelay": 2.5,
       "PositionOffset": {
         "X": 0,
-        "Y": 32,
+        "Y": 35,
         "Z": 0
       },
       "LifeSpan": {
@@ -60,10 +60,10 @@
     },
     {
       "SpawnerId": "HTM_Firework_Logo_Frame_White",
-      "StartDelay": 2.55,
+      "StartDelay": 2.5,
       "PositionOffset": {
         "X": 0,
-        "Y": 32,
+        "Y": 35,
         "Z": 0
       },
       "LifeSpan": {
@@ -72,7 +72,7 @@
       }
     }
   ],
-  "LifeSpan": 8.15,
+  "LifeSpan": 8.1,
   "IsImportant": true,
   "CullDistance": 1000,
   "BoundingRadius": 150
