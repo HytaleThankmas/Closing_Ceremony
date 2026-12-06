@@ -6,8 +6,8 @@
   "ParticleRotateWithSpawner": true,
   "MaxConcurrentParticles": 2,
   "ParticleLifeSpan": {
-    "Min": 5.2,
-    "Max": 5.2
+    "Min": 4,
+    "Max": 4
   },
   "Particle": {
     "Texture": "Particles/HTM_Logo_Tree.png",
@@ -26,20 +26,21 @@
           }
         }
       },
-      "4": {
+      "5": {
         "Opacity": 1,
         "Scale": {
           "X": {
-            "Min": 3,
-            "Max": 3
+            "Min": 2.65,
+            "Max": 2.65
           },
           "Y": {
-            "Min": 3,
-            "Max": 3
+            "Min": 2.65,
+            "Max": 2.65
           }
         }
       },
-      "7": {
+      "40": {
+        "Opacity": 1,
         "Scale": {
           "X": {
             "Min": 2.65,
@@ -50,9 +51,6 @@
             "Max": 2.65
           }
         }
-      },
-      "62": {
-        "Opacity": 1
       },
       "100": {
         "Opacity": 0,
