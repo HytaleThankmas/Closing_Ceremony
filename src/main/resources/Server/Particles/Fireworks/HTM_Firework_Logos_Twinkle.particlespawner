@@ -1,0 +1,112 @@
+{
+  "RenderMode": "BlendAdd",
+  "LightInfluence": 0,
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "Shape": "Sphere",
+  "EmitOffset": {
+    "X": {
+      "Min": 0,
+      "Max": 50
+    },
+    "Y": {
+      "Min": 0,
+      "Max": 20
+    },
+    "Z": {
+      "Min": 0,
+      "Max": 50
+    }
+  },
+  "ParticleRotationInfluence": "Billboard",
+  "MaxConcurrentParticles": 120,
+  "ParticleLifeSpan": {
+    "Min": 0.6,
+    "Max": 1.2
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/Star3.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 0,
+            "Max": 0
+          },
+          "Y": {
+            "Min": 0,
+            "Max": 0
+          }
+        },
+        "Color": "#ffffff"
+      },
+      "25": {
+        "Opacity": 1,
+        "Scale": {
+          "X": {
+            "Min": 1.5,
+            "Max": 1.5
+          },
+          "Y": {
+            "Min": 1.5,
+            "Max": 1.5
+          }
+        },
+        "Color": "#ffffff"
+      },
+      "50": {
+        "Opacity": 0.3,
+        "Scale": {
+          "X": {
+            "Min": 0.75,
+            "Max": 0.75
+          },
+          "Y": {
+            "Min": 0.75,
+            "Max": 0.75
+          }
+        },
+        "Color": "#ffffff"
+      },
+      "75": {
+        "Opacity": 1,
+        "Scale": {
+          "X": {
+            "Min": 1.5,
+            "Max": 1.5
+          },
+          "Y": {
+            "Min": 1.5,
+            "Max": 1.5
+          }
+        },
+        "Color": "#ffffff"
+      },
+      "100": {
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 0,
+            "Max": 0
+          },
+          "Y": {
+            "Min": 0,
+            "Max": 0
+          }
+        },
+        "Color": "#ffffff"
+      }
+    },
+    "InitialAnimationFrame": {
+      "Opacity": 1
+    },
+    "SoftParticles": "Disable"
+  },
+  "SpawnRate": {
+    "Min": 70,
+    "Max": 70
+  }
+}

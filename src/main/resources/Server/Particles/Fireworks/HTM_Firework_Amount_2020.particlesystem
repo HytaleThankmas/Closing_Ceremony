@@ -1,0 +1,141 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "HTM_Firework_Rocket_Trail",
+      "SpawnRate": {
+        "Min": 1,
+        "Max": 1
+      },
+      "MaxConcurrent": 1,
+      "TotalSpawners": 1,
+      "LifeSpan": {
+        "Min": 2.5,
+        "Max": 2.5
+      },
+      "InitialVelocity": {
+        "Speed": {
+          "Min": 26.5,
+          "Max": 26.5
+        },
+        "Pitch": {
+          "Min": 90,
+          "Max": 90
+        },
+        "Yaw": {
+          "Min": 0,
+          "Max": 0
+        }
+      },
+      "Attractors": [
+        {
+          "LinearAcceleration": {
+            "Y": -10
+          }
+        }
+      ]
+    },
+    {
+      "SpawnerId": "HTM_Firework_Rocket_Sparks",
+      "SpawnRate": {
+        "Min": 1,
+        "Max": 1
+      },
+      "MaxConcurrent": 1,
+      "TotalSpawners": 1,
+      "LifeSpan": {
+        "Min": 2.5,
+        "Max": 2.5
+      },
+      "InitialVelocity": {
+        "Speed": {
+          "Min": 26.5,
+          "Max": 26.5
+        },
+        "Pitch": {
+          "Min": 90,
+          "Max": 90
+        },
+        "Yaw": {
+          "Min": 0,
+          "Max": 0
+        }
+      },
+      "Attractors": [
+        {
+          "LinearAcceleration": {
+            "Y": -10
+          }
+        }
+      ]
+    },
+    {
+      "SpawnerId": "HTM_Firework_Amount_2020_Image",
+      "StartDelay": 2.5,
+      "PositionOffset": {
+        "Y": 35
+      }
+    },
+    {
+      "SpawnerId": "HTM_Firework_Amount_Frame",
+      "StartDelay": 2.5,
+      "PositionOffset": {
+        "Y": 35
+      },
+      "LifeSpan": {
+        "Min": 3,
+        "Max": 3
+      }
+    },
+    {
+      "SpawnerId": "HTM_Firework_Amount_Rain",
+      "StartDelay": 2.7,
+      "PositionOffset": {
+        "Y": 20
+      },
+      "LifeSpan": {
+        "Min": 2.3,
+        "Max": 2.3
+      }
+    },
+    {
+      "SpawnerId": "HTM_Firework_Image_Flash",
+      "StartDelay": 2.5,
+      "PositionOffset": {
+        "Y": 35
+      }
+    },
+    {
+      "SpawnerId": "HTM_Firework_Amounts_Pop",
+      "StartDelay": 2.5,
+      "PositionOffset": {
+        "Y": 35
+      }
+    },
+    {
+      "SpawnerId": "HTM_Firework_Amounts_Twinkle",
+      "StartDelay": 2.7,
+      "PositionOffset": {
+        "Y": 35
+      },
+      "LifeSpan": {
+        "Min": 1.5,
+        "Max": 1.5
+      }
+    },
+    {
+      "SpawnerId": "HTM_Firework_Amounts_Dust",
+      "StartDelay": 4.1,
+      "PositionOffset": {
+        "Y": 35
+      },
+      "LifeSpan": {
+        "Min": 1.5,
+        "Max": 1.5
+      }
+    }
+  ],
+  "LifeSpan": 8.1,
+  "IsImportant": true,
+  "CullDistance": 1000,
+  "BoundingRadius": 150
+}

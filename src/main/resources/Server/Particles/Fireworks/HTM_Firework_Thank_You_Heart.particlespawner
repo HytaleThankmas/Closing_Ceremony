@@ -1,0 +1,87 @@
+{
+  "RenderMode": "BlendAdd",
+  "ParticleRotationInfluence": "BillboardY",
+  "LinearFiltering": true,
+  "LightInfluence": 0,
+  "ParticleRotateWithSpawner": true,
+  "MaxConcurrentParticles": 2,
+  "ParticleLifeSpan": {
+    "Min": 4,
+    "Max": 4
+  },
+  "Particle": {
+    "Texture": "Particles/HTM_Heart.png",
+    "ScaleRatioConstraint": "None",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 0,
+            "Max": 0
+          },
+          "Y": {
+            "Min": 0,
+            "Max": 0
+          }
+        },
+        "Color": "#ff1030"
+      },
+      "5": {
+        "Opacity": 1,
+        "Scale": {
+          "X": {
+            "Min": 9,
+            "Max": 9
+          },
+          "Y": {
+            "Min": 9,
+            "Max": 9
+          }
+        },
+        "Color": "#ff1030"
+      },
+      "40": {
+        "Opacity": 1,
+        "Scale": {
+          "X": {
+            "Min": 9,
+            "Max": 9
+          },
+          "Y": {
+            "Min": 9,
+            "Max": 9
+          }
+        },
+        "Color": "#ff1030"
+      },
+      "100": {
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 9,
+            "Max": 9
+          },
+          "Y": {
+            "Min": 9,
+            "Max": 9
+          }
+        },
+        "Color": "#ff1030"
+      }
+    },
+    "InitialAnimationFrame": {
+      "Opacity": 1
+    },
+    "SoftParticles": "Disable"
+  },
+  "SpawnBurst": true,
+  "SpawnRate": {
+    "Min": 2,
+    "Max": 2
+  },
+  "TotalParticles": {
+    "Min": 2,
+    "Max": 2
+  }
+}

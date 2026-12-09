@@ -29,9 +29,7 @@
       "Attractors": [
         {
           "LinearAcceleration": {
-            "X": 0,
-            "Y": -10,
-            "Z": 0
+            "Y": -10
           }
         }
       ]
@@ -40,18 +38,14 @@
       "SpawnerId": "HTM_Firework_Flash",
       "StartDelay": 2.5,
       "PositionOffset": {
-        "X": 0,
-        "Y": 35,
-        "Z": 0
+        "Y": 35
       }
     },
     {
       "SpawnerId": "HTM_Firework_Fish_Burst",
       "StartDelay": 2.5,
       "PositionOffset": {
-        "X": 0,
-        "Y": 35,
-        "Z": 0
+        "Y": 35
       },
       "SpawnRate": {
         "Min": 9,
@@ -91,9 +85,7 @@
           },
           "RadialTangentAcceleration": 20,
           "LinearAcceleration": {
-            "X": 0,
-            "Y": -1,
-            "Z": 0
+            "Y": -1
           }
         }
       ]
@@ -102,9 +94,7 @@
       "SpawnerId": "HTM_Firework_Fish_Burst",
       "StartDelay": 2.5,
       "PositionOffset": {
-        "X": 0,
-        "Y": 35,
-        "Z": 0
+        "Y": 35
       },
       "SpawnRate": {
         "Min": 9,
@@ -144,9 +134,7 @@
           },
           "RadialTangentAcceleration": -20,
           "LinearAcceleration": {
-            "X": 0,
-            "Y": -1,
-            "Z": 0
+            "Y": -1
           }
         }
       ]
@@ -155,9 +143,7 @@
       "SpawnerId": "HTM_Firework_Fish_Burst",
       "StartDelay": 2.5,
       "PositionOffset": {
-        "X": 0,
-        "Y": 35,
-        "Z": 0
+        "Y": 35
       },
       "SpawnRate": {
         "Min": 9,
@@ -197,9 +183,7 @@
           },
           "RadialTangentAcceleration": 20,
           "LinearAcceleration": {
-            "X": 0,
-            "Y": -1,
-            "Z": 0
+            "Y": -1
           }
         }
       ]
@@ -208,9 +192,7 @@
       "SpawnerId": "HTM_Firework_Fish_Burst",
       "StartDelay": 2.5,
       "PositionOffset": {
-        "X": 0,
-        "Y": 35,
-        "Z": 0
+        "Y": 35
       },
       "SpawnRate": {
         "Min": 9,
@@ -250,9 +232,7 @@
           },
           "RadialTangentAcceleration": -20,
           "LinearAcceleration": {
-            "X": 0,
-            "Y": -1,
-            "Z": 0
+            "Y": -1
           }
         }
       ]

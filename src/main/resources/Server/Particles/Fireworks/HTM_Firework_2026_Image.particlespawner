@@ -10,7 +10,7 @@
     "Max": 4
   },
   "Particle": {
-    "Texture": "Particles/HTM_Logo_2026.png",
+    "Texture": "Particles/HTM_2026.png",
     "ScaleRatioConstraint": "None",
     "Animation": {
       "0": {
