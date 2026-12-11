@@ -1,0 +1,25 @@
+{
+  "AudioCategory": "AudioCat_SFX",
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Fireworks/HTM_Fireworks_SFX_1.ogg",
+        "Sounds/Fireworks/HTM_Fireworks_SFX_3.ogg",
+        "Sounds/Fireworks/HTM_Fireworks_SFX_6.ogg",
+        "Sounds/Fireworks/HTM_Fireworks_SFX_7.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": 0,
+        "MaxPitch": 4,
+        "MinVolume": -4,
+        "MaxVolume": 0
+      },
+      "RoundRobinHistorySize": 2
+    }
+  ],
+  "Volume": 10,
+  "MaxDistance": 500,
+  "StartAttenuationDistance": 150,
+  "MaxInstance": 100,
+  "PreventSoundInterruption": true
+}

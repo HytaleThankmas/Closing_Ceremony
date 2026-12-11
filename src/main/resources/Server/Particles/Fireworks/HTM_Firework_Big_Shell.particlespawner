@@ -1,0 +1,117 @@
+{
+  "RenderMode": "BlendAdd",
+  "Shape": "Sphere",
+  "EmitOffset": {
+    "X": {
+      "Min": 1,
+      "Max": 1
+    },
+    "Y": {
+      "Min": 1,
+      "Max": 1
+    },
+    "Z": {
+      "Min": 1,
+      "Max": 1
+    }
+  },
+  "UseEmitDirection": true,
+  "ParticleRotationInfluence": "Billboard",
+  "LightInfluence": 0,
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "MaxConcurrentParticles": 315,
+  "ParticleLifeSpan": {
+    "Min": 3,
+    "Max": 3.75
+  },
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 16.5,
+      "Max": 18
+    }
+  },
+  "Attractors": [
+    {
+      "LinearAcceleration": {
+        "Y": -1.5
+      },
+      "DampingMultiplier": {
+        "X": 0.95,
+        "Y": 0.95,
+        "Z": 0.95
+      }
+    }
+  ],
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/Ball3.png",
+    "ScaleRatioConstraint": "None",
+    "Animation": {
+      "0": {
+        "Opacity": 1,
+        "Scale": {
+          "X": {
+            "Min": 2.2,
+            "Max": 2.2
+          },
+          "Y": {
+            "Min": 2.2,
+            "Max": 2.2
+          }
+        }
+      },
+      "15": {
+        "Scale": {
+          "X": {
+            "Min": 2.2,
+            "Max": 2.2
+          },
+          "Y": {
+            "Min": 2.2,
+            "Max": 2.2
+          }
+        }
+      },
+      "75": {
+        "Opacity": 0.6
+      },
+      "100": {
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 2.2,
+            "Max": 2.2
+          },
+          "Y": {
+            "Min": 2.2,
+            "Max": 2.2
+          }
+        }
+      }
+    },
+    "InitialAnimationFrame": {
+      "Opacity": 1,
+      "Scale": {
+        "X": {
+          "Min": 0.9,
+          "Max": 0.9
+        },
+        "Y": {
+          "Min": 0.9,
+          "Max": 0.9
+        }
+      }
+    },
+    "SoftParticles": "Disable"
+  },
+  "SpawnBurst": true,
+  "SpawnRate": {
+    "Min": 315,
+    "Max": 315
+  },
+  "TotalParticles": {
+    "Min": 315,
+    "Max": 315
+  }
+}

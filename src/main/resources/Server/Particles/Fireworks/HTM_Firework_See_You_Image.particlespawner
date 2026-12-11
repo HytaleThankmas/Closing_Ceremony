@@ -4,7 +4,7 @@
   "LinearFiltering": true,
   "LightInfluence": 0,
   "ParticleRotateWithSpawner": true,
-  "MaxConcurrentParticles": 2,
+  "MaxConcurrentParticles": 1,
   "ParticleLifeSpan": {
     "Min": 4,
     "Max": 4
@@ -38,6 +38,24 @@
             "Max": 6.5
           }
         }
+      },
+      "10": {
+        "Opacity": 0.85
+      },
+      "15": {
+        "Opacity": 1
+      },
+      "20": {
+        "Opacity": 0.8
+      },
+      "25": {
+        "Opacity": 1
+      },
+      "30": {
+        "Opacity": 0.85
+      },
+      "35": {
+        "Opacity": 1
       },
       "40": {
         "Opacity": 1,
@@ -73,11 +91,18 @@
   },
   "SpawnBurst": true,
   "SpawnRate": {
-    "Min": 2,
-    "Max": 2
+    "Min": 1,
+    "Max": 1
   },
   "TotalParticles": {
-    "Min": 2,
-    "Max": 2
+    "Min": 1,
+    "Max": 1
+  },
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMapWave.png",
+    "Scale": 2,
+    "SpeedY": 0.25,
+    "Strength": 0.75,
+    "StrengthCurveType": "Constant"
   }
 }
